@@ -1,8 +1,7 @@
-import random
+from random_number import generate_random_number
 
-print("Hello World")
-print("Hello Angelo")
+name=input("Enter your name: ")
 
+greeting = f"Hello, {name}! Welcome to the random number generator."
 
-number = random.randint(1, 100)
-print(number)
+print(greeting)
